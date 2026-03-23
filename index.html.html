@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pubic Lice Information</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #6dd5ed, #2193b0);
+      color: #333;
+    }
+    header {
+      background-color: #ff7e5f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #feb47b;
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 20px;
+    }
+    .page {
+      display: none;
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    .active {
+      display: block;
+    }
+    img {
+      margin-top: 15px;
+      border-radius: 10px;
+      max-width: 100%;
+    }
+    footer {
+      background: #ff7e5f;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Pubic Lice Information Website</h1>
+</header>
+
+<nav>
+  <a href="#" onclick="showPage('home')">Home</a>
+  <a href="#" onclick="showPage('about')">About</a>
+  <a href="#" onclick="showPage('facts')">Facts</a>
+  <a href="#" onclick="showPage('treatment')">Treatment</a>
+</nav>
+
+<div class="container">
+
+  <div id="home" class="page active">
+    <h2>Home</h2>
+    <p>Welcome to this informational website about pubic lice. This site explains what they are, how they spread, and how they can be treated.</p>
+    <div style="text-align:center;">
+      <img src="pic1.jpg" alt="Pubic lice close up" width="300">
+    </div>
+  </div>
+
+  <div id="about" class="page">
+    <h2>About Pubic Lice</h2>
+    <p>Pubic lice, often called "crabs," are tiny parasitic insects that live in coarse human hair, especially in the pubic region. They survive by feeding on small amounts of human blood and are adapted to cling tightly to hair shafts.</p>
+
+    <p>These parasites are usually spread through close physical contact, most commonly during intimate contact. However, in rare cases, they may also spread through shared items such as bedding, towels, or clothing.</p>
+
+    <p>Pubic lice are not related to poor hygiene. Anyone can get them regardless of how clean they are. The main symptom is itching caused by an allergic reaction to the bites.</p>
+
+    <p>If left untreated, pubic lice can continue to reproduce and spread. Fortunately, they are treatable with proper medications and hygiene practices.</p>
+
+    <div style="text-align:center;">
+      <img src="pic2.jpg" alt="Lice under microscope" width="300">
+    </div>
+  </div>
+
+  <div id="facts" class="page">
+    <h2>Facts</h2>
+    <ul>
+      <li>Pubic lice are very small, about the size of a pinhead.</li>
+      <li>They are commonly called "crabs" because of their shape.</li>
+      <li>They cannot jump or fly.</li>
+      <li>They spread mainly through close physical contact.</li>
+      <li>They can live in other coarse hair like chest hair or eyelashes.</li>
+      <li>They lay eggs called nits that attach to hair.</li>
+      <li>Itching is the most common symptom.</li>
+      <li>They do not transmit serious diseases.</li>
+      <li>They can survive for a short time off the human body.</li>
+      <li>They are treatable with over-the-counter medications.</li>
+    </ul>
+
+    <div style="text-align:center;">
+      <img src="pic3.jpg" alt="Lice in hair" width="300">
+    </div>
+  </div>
+
+  <div id="treatment" class="page">
+    <h2>Treatment</h2>
+    <p>Pubic lice can be treated using over-the-counter lotions or shampoos that are specifically designed to kill lice. These products should be used exactly as directed.</p>
+
+    <p>All clothing, bedding, and towels used recently should be washed in hot water and dried on high heat to kill any remaining lice or eggs.</p>
+
+    <p>It is important to inform close contacts so they can also be checked and treated if necessary. Avoid close contact until treatment is complete.</p>
+
+    <p>In some cases, a doctor may prescribe stronger medication if over-the-counter treatments do not work.</p>
+  </div>
+
+</div>
+
+<footer>
+  <p>Informational Website Project</p>
+</footer>
+
+<script>
+  function showPage(pageId) {
+    const pages = document.querySelectorAll('.page');
+    pages.forEach(page => page.classList.remove('active'));
+    document.getElementById(pageId).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
